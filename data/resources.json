@@ -2201,5 +2201,27 @@
     "siteAccess": "free",
     "networkType": "magic-maybe",
     "networkHint": "部分网络环境可能需要魔法访问"
+  },
+  {
+    "id": "RES-000419",
+    "name": "BotsTest · 机器人与具身智能资源目录",
+    "form": "网站",
+    "category": "AI教育资源导航",
+    "description": "按任务查找具身智能模型、数据集和评测基准，浏览带来源链接的机器人规格与学习路线。",
+    "url": "https://botstest.com/",
+    "author": "BotsTest",
+    "language": "中英双语",
+    "access": "部分免费",
+    "accessNote": "无需注册即可浏览目录与学习路线；另有可选付费收录方案。",
+    "updated": "未标明",
+    "status": "已核验页面",
+    "license": "未明确",
+    "selectedLibraries": [
+      "AI教育资源"
+    ],
+    "sourceHost": "botstest.com",
+    "siteAccess": "free",
+    "networkType": "unverified",
+    "networkHint": "已核验网页可打开，国内网络环境未单独测试"
   }
 ]
